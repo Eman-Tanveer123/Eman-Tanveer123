@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Eman Tanveer 👋
 
-<!--
-**Eman-Tanveer123/Eman-Tanveer123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **BS Software Engineering student at Fatima Jinnah Women University (FJWU)**, Rawalpindi, Pakistan.
 
-Here are some ideas to get you started:
+### 🎓 About Me
+- 🔭 Currently pursuing **BS Software Engineering** at **Fatima Jinnah Women University (FJWU)**
+- ☁️ Exploring **Cloud Computing** (AWS EC2, IAM, Docker, Linux/CLI)
+- 🤖 Interested in **Machine Learning**, Data Analysis, and Research Literature Reviews
+- 💻 Working with **Git, GitHub, Python**, and modern software development workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Tools
+- **Cloud & DevOps:** AWS (EC2, IAM), Docker, Git, GitHub, GitHub Codespaces, Linux CLI
+- **Programming & Research:** Python, Software Engineering, Data Analysis, Technical Writing
+
+### 🔗 Connect With Me
+- **LinkedIn:** [Eman Tanveer](https://www.linkedin.com/in/eman-tanveer-fjwu)
+- **GitHub:** [@Eman-Tanveer123](https://github.com/Eman-Tanveer123)
+- 
